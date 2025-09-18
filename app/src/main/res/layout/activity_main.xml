@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="50dp"
+    tools:context=".MainActivity">
+
+    <Spinner
+        android:id="@+id/spinner"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:padding="8dp" />
+
+    <EditText
+        android:id="@+id/editIdade"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:hint="Digite sua idade"
+        android:inputType="number"
+        android:padding="8dp" />
+
+    <Button
+        android:id="@+id/buttonCalcular"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:padding="2dp"
+        app:icon="@drawable/outline_access_time_filled_24"
+        app:iconGravity="textEnd"
+        app:iconSize="20dp"
+        app:backgroundTint="@color/purple"
+        android:fontFamily="@font/philosopher"
+        android:textColor="@color/quaseBranco"
+        android:textSize="25dp"
+        android:text="Calcular" />
+
+    <TextView
+        android:id="@+id/textResultado"
+        android:layout_width="match_parent"
+        android:layout_height="69dp"
+        android:layout_margin="10dp"
+        android:backgroundTint="@color/quaseBranco"
+        android:fontFamily="sans-serif-black"
+        android:gravity="center_horizontal"
+        android:padding="5dp"
+        android:textColor="@color/roxo"
+        android:textSize="20sp"
+        tools:text="Resultado" />
+
+    <TextView
+        android:id="@+id/textAluna"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_margin="10dp"
+        android:backgroundTint="@color/quaseBranco"
+        android:fontFamily="@font/sun"
+        android:gravity="center_horizontal"
+        android:padding="5dp"
+        android:text="Cecilia Tavares Barreto"
+        android:textColor="@color/purple"
+        android:textSize="30sp" />
+
+</LinearLayout>
